@@ -1,0 +1,16 @@
+/.venv
+__pycache__
+*.pyc
+*.pyo
+*.pyd
+.Python
+env/
+build/
+dist/
+.git
+.gitignore
+.env
+*.sqlite3
+/media
+/staticfiles
+node_modules

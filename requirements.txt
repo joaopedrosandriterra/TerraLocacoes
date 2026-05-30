@@ -1,0 +1,118 @@
+# ============================================================
+#  Terra Locações — requirements.txt
+#  Python 3.12+ / Django 5.x
+# ============================================================
+
+# ----------------------------
+# CORE
+# ----------------------------
+Django==5.0.6
+python-decouple==3.8          # Variáveis de ambiente (.env)
+psycopg2-binary==2.9.9        # Driver PostgreSQL
+
+# ----------------------------
+# AUTENTICAÇÃO E SEGURANÇA
+# ----------------------------
+django-allauth==0.63.3        # Login, cadastro, 2FA
+django-allauth[mfa]           # Autenticação de dois fatores
+django-axes==6.4.0            # Bloqueia IPs após tentativas falhas
+argon2-cffi==23.1.0           # Hash de senha mais seguro (substituir pbkdf2)
+cryptography==42.0.8          # Criptografia geral
+
+# ----------------------------
+# INTERFACE E FRONT-END
+# ----------------------------
+django-tailwind==3.8.0        # Integração Tailwind CSS com Django
+django-widget-tweaks==1.5.0   # Customizar widgets de formulários no template
+django-crispy-forms==2.3      # Formulários bonitos e reutilizáveis
+crispy-tailwind==1.0.3        # Pack Tailwind para crispy-forms
+
+# ----------------------------
+# FILTROS E BUSCA
+# ----------------------------
+django-filter==24.2           # Filtros avançados em listagens
+django-tables2==2.7.0         # Tabelas paginadas e ordenáveis
+
+# ----------------------------
+# GERAÇÃO DE PDF
+# ----------------------------
+reportlab==4.2.2              # Geração de PDF (OS, contratos, recibos)
+WeasyPrint==62.3              # Alternativa: PDF a partir de HTML/CSS
+
+# ----------------------------
+# PLANILHAS E EXPORTAÇÃO
+# ----------------------------
+openpyxl==3.1.3               # Leitura e escrita de .xlsx
+pandas==2.2.2                 # Manipulação de dados e relatórios
+xlwt==1.3.0                   # Exportar .xls (legado)
+tablib==3.5.0                 # Exportar tabelas em vários formatos
+
+# ----------------------------
+# IMAGENS E ARQUIVOS
+# ----------------------------
+Pillow==10.3.0                # Processamento de imagens (fotos de equipamentos)
+django-storages==1.14.3       # Backend de armazenamento (local, S3, etc.)
+
+# ----------------------------
+# FORMULÁRIOS E VALIDAÇÃO
+# ----------------------------
+django-localflavor==4.0       # Campos BR: CPF, CNPJ, CEP, etc.
+validate-docbr==1.10.0        # Validação CPF/CNPJ
+requests==2.32.3              # Chamadas a APIs externas (ViaCEP, ReceitaWS)
+
+# ----------------------------
+# DATAS, MOEDA E FORMATAÇÃO
+# ----------------------------
+python-dateutil==2.9.0        # Manipulação avançada de datas
+babel==2.15.0                 # Formatação de moeda (R$), datas em pt-BR
+
+# ----------------------------
+# AUDITORIA E LOGS
+# ----------------------------
+django-auditlog==3.0.0        # Log de quem alterou o quê e quando
+django-simple-history==3.7.0  # Histórico de alterações por modelo
+
+# ----------------------------
+# TAREFAS E NOTIFICAÇÕES
+# ----------------------------
+celery==5.4.0                 # Tarefas assíncronas (envio de e-mail, alertas)
+redis==5.0.6                  # Broker para o Celery
+django-celery-beat==2.6.0     # Agendamento de tarefas periódicas (vencimentos)
+django-celery-results==2.5.1  # Armazenar resultados das tarefas
+
+# ----------------------------
+# E-MAIL
+# ----------------------------
+# (Django já inclui backend SMTP — configure no settings.py)
+# Para serviço externo como SendGrid ou Mailgun:
+# sendgrid==6.11.0
+# django-anymail==10.3
+
+# ----------------------------
+# PAGINAÇÃO E UTILITÁRIOS
+# ----------------------------
+django-extensions==3.2.3      # Utilitários de desenvolvimento (shell_plus, etc.)
+django-environ==0.11.2        # Alternativa ao python-decouple (opcional)
+
+# ----------------------------
+# PRODUÇÃO
+# ----------------------------
+gunicorn==22.0.0              # Servidor WSGI para produção
+whitenoise==6.7.0             # Servir arquivos estáticos com eficiência
+django-csp==3.8               # Content Security Policy (cabeçalhos de segurança)
+django-cors-headers==4.4.0    # CORS se usar API REST futuramente
+
+# ----------------------------
+# DESENVOLVIMENTO (remover em produção)
+# ----------------------------
+django-debug-toolbar==4.4.2   # Painel de debug (SQL, tempo, etc.)
+ipython==8.26.0               # Shell interativo melhorado
+factory-boy==3.3.1            # Fixtures para testes
+Faker==25.9.1                 # Dados falsos para popular o banco em testes
+
+# ----------------------------
+# TESTES
+# ----------------------------
+pytest==8.2.2
+pytest-django==4.8.0
+coverage==7.5.3               # Cobertura de testes

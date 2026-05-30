@@ -1,0 +1,1 @@
+# equipamentos app package

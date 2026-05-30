@@ -1,0 +1,126 @@
+# =========================
+# Python
+# =========================
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+ENV/
+.venv/
+
+# Distribuição
+build/
+dist/
+*.egg-info/
+.eggs/
+
+# Logs
+*.log
+
+# Testes
+.coverage
+htmlcov/
+.pytest_cache/
+
+# VS Code
+.vscode/
+
+# PyCharm
+.idea/
+
+# =========================
+# Django
+# =========================
+db.sqlite3
+db.sqlite3-journal
+
+media/
+staticfiles/
+
+# Arquivos locais
+local_settings.py
+
+# Segredos
+.env
+.env.*
+
+# =========================
+# PostgreSQL
+# =========================
+*.sql
+postgres_data/
+pgdata/
+
+# =========================
+# Tailwind CSS
+# =========================
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Cache
+.cache/
+.parcel-cache/
+
+# Build
+dist/
+build/
+
+# =========================
+# Docker
+# =========================
+.docker/
+docker-data/
+*.pid
+
+# Docker Compose Override
+docker-compose.override.yml
+
+# =========================
+# Sistema Operacional
+# =========================
+.DS_Store
+Thumbs.db
+
+# =========================
+# Arquivos temporários
+# =========================
+*.tmp
+*.bak
+*.swp
+*~
+
+# =========================
+# Migrations compiladas
+# =========================
+**/migrations/*.pyc
+
+# =========================
+# Coverage
+# =========================
+.coverage
+coverage.xml
+
+# =========================
+# MyPy
+# =========================
+.mypy_cache/
+
+# =========================
+# Ruff
+# =========================
+.ruff_cache/
+
+# =========================
+# Pyre
+# =========================
+.pyre/
+
+# =========================
+# Jupyter
+# =========================
+.ipynb_checkpoints/
